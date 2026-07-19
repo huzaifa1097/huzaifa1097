@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **ahmadhuzaifa1097@gmail.com** For Collaboration/Project/Hiring or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Ai agents and Full Stack Development
+- 🔭 **I’m currently working as a :** Software Engineer @Navtech 
 - 🌱 **I’m currently learning:** Agentic Ai
 - 👯 **I’m looking for Opportunities :** Yes
 - 🤔 **If you are interested in my profile or any of my projects feel free to conatct me :)**
